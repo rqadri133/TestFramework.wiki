@@ -1,3 +1,4 @@
+Test Framework Model
 
 The Test Framework Model is an enhancement of current testing model at CG group which was implemented by Infosys. There’s a need of this framework because of continuous data transformation and transition need between one or more end point nodes through different DTS Tools like SSIS and informatics or other ETL services. This Test Data Transformation portal provides segregated based testing and will ensure that every requirement has been mapped correctly between end points.
 
@@ -31,14 +32,47 @@ INSTRUMENT.SOME_IND = ‘Y’ @ ‘FDFFD’ ^ INSTURMENT.SOME_IND = : FuncCode13
 
 @	The Value Should be
 ^	ELSE IF 
- : FunctionCode for example func1234	The Evaluation result from function 
+ : FunctionCode for example func1234	The Evaluation result from function after colon for any complex logic 
 	
 	
 	
 NT.DSFDFDF = ‘JRKTRTT’ THEN ‘LIKRO’   
 The above will transform as INSTRUMENT.KIOT = ‘rtrtr’ @ ‘LIKOT’ and the other is ^ means else if condition  
 
+So for example the maximum for any column 
+
+The: Colon followed up by Scalar Function Name which the model will run all scripts first for function verification 
+
+
+
 
 
  
          
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 	
+
+
+
+
+
+
+
+
+  
+
+
+	
+
